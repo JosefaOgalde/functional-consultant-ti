@@ -1,0 +1,434 @@
+{
+  "configuracion_sistema": {
+    "sistema": "Sistema ERP",
+    "fecha_configuracion": "2026-02-16T17:26:37.829210",
+    "version": "1.0",
+    "parametros": {
+      "tiempo_maximo_proceso": 24,
+      "notificaciones_habilitadas": true,
+      "workflow_activo": true,
+      "auto_asignacion": true,
+      "categorias_disponibles": [
+        "Solicitud",
+        "Aprobación",
+        "Rechazo",
+        "Consulta"
+      ],
+      "roles": [
+        "Administrador",
+        "Usuario",
+        "Aprobador"
+      ],
+      "permisos_Administrador": [
+        "lectura",
+        "escritura",
+        "configuracion",
+        "eliminacion"
+      ],
+      "permisos_Usuario": [
+        "lectura",
+        "escritura"
+      ],
+      "modulos_Administrador": [
+        "Todos"
+      ],
+      "modulos_Usuario": [
+        "Solicitudes",
+        "Consultas"
+      ],
+      "workflows": [
+        {
+          "nombre": "Aprobación de Solicitudes",
+          "pasos": [
+            "Creación",
+            "Revisión",
+            "Aprobación",
+            "Finalización"
+          ],
+          "activo": true
+        }
+      ]
+    },
+    "descripcion": "Configuración de Sistema ERP según requerimientos funcionales",
+    "modulos_configurados": [
+      "General",
+      "Notificaciones",
+      "Usuarios",
+      "Workflow"
+    ],
+    "validaciones": [
+      {
+        "parametro": "tiempo_maximo_proceso",
+        "tipo_validacion": "Numérico",
+        "regla": "Debe ser un número entero (valor actual: 24)",
+        "mensaje_error": "El valor de tiempo_maximo_proceso no es válido"
+      },
+      {
+        "parametro": "notificaciones_habilitadas",
+        "tipo_validacion": "Booleano",
+        "regla": "Debe ser verdadero o falso",
+        "mensaje_error": "El valor de notificaciones_habilitadas no es válido"
+      },
+      {
+        "parametro": "workflow_activo",
+        "tipo_validacion": "Booleano",
+        "regla": "Debe ser verdadero o falso",
+        "mensaje_error": "El valor de workflow_activo no es válido"
+      },
+      {
+        "parametro": "auto_asignacion",
+        "tipo_validacion": "Booleano",
+        "regla": "Debe ser verdadero o falso",
+        "mensaje_error": "El valor de auto_asignacion no es válido"
+      },
+      {
+        "parametro": "categorias_disponibles",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 4 elementos",
+        "mensaje_error": "El valor de categorias_disponibles no es válido"
+      },
+      {
+        "parametro": "roles",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 3 elementos",
+        "mensaje_error": "El valor de roles no es válido"
+      },
+      {
+        "parametro": "permisos_Administrador",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 4 elementos",
+        "mensaje_error": "El valor de permisos_Administrador no es válido"
+      },
+      {
+        "parametro": "permisos_Usuario",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 2 elementos",
+        "mensaje_error": "El valor de permisos_Usuario no es válido"
+      },
+      {
+        "parametro": "modulos_Administrador",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 1 elementos",
+        "mensaje_error": "El valor de modulos_Administrador no es válido"
+      },
+      {
+        "parametro": "modulos_Usuario",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 2 elementos",
+        "mensaje_error": "El valor de modulos_Usuario no es válido"
+      },
+      {
+        "parametro": "workflows",
+        "tipo_validacion": "Lista",
+        "regla": "Debe ser una lista con 1 elementos",
+        "mensaje_error": "El valor de workflows no es válido"
+      }
+    ],
+    "valores_por_defecto": {
+      "tiempo_maximo_proceso": 24,
+      "notificaciones_habilitadas": true,
+      "workflow_activo": true,
+      "auto_asignacion": true,
+      "categorias_disponibles": [
+        "Solicitud",
+        "Aprobación",
+        "Rechazo",
+        "Consulta"
+      ],
+      "roles": [
+        "Administrador",
+        "Usuario",
+        "Aprobador"
+      ],
+      "permisos_Administrador": [
+        "lectura",
+        "escritura",
+        "configuracion",
+        "eliminacion"
+      ],
+      "permisos_Usuario": [
+        "lectura",
+        "escritura"
+      ],
+      "modulos_Administrador": [
+        "Todos"
+      ],
+      "modulos_Usuario": [
+        "Solicitudes",
+        "Consultas"
+      ],
+      "workflows": [
+        {
+          "nombre": "Aprobación de Solicitudes",
+          "pasos": [
+            "Creación",
+            "Revisión",
+            "Aprobación",
+            "Finalización"
+          ],
+          "activo": true
+        }
+      ]
+    },
+    "roles_y_permisos": [
+      {
+        "rol": "Administrador",
+        "permisos": [
+          "lectura",
+          "escritura",
+          "configuracion",
+          "eliminacion"
+        ],
+        "modulos_acceso": [
+          "Todos"
+        ]
+      },
+      {
+        "rol": "Usuario",
+        "permisos": [
+          "lectura",
+          "escritura"
+        ],
+        "modulos_acceso": [
+          "Solicitudes",
+          "Consultas"
+        ]
+      },
+      {
+        "rol": "Aprobador",
+        "permisos": [
+          "lectura",
+          "escritura"
+        ],
+        "modulos_acceso": [
+          "General"
+        ]
+      }
+    ],
+    "workflows": [
+      {
+        "nombre": "Aprobación de Solicitudes",
+        "pasos": [
+          "Creación",
+          "Revisión",
+          "Aprobación",
+          "Finalización"
+        ],
+        "activo": true
+      }
+    ],
+    "notas_implementacion": [
+      "Configuración para sistema Sistema ERP",
+      "Validar todos los parámetros antes de aplicar en producción",
+      "Realizar pruebas en ambiente de desarrollo primero",
+      "Documentar cualquier cambio adicional realizado",
+      "Capacitar a usuarios finales sobre nuevas configuraciones"
+    ]
+  },
+  "documentacion_parametros": {
+    "sistema": "Sistema ERP",
+    "fecha_documentacion": "2026-02-16T17:26:37.829264",
+    "parametros_documentados": [
+      {
+        "parametro": "tiempo_maximo_proceso",
+        "valor": 24,
+        "tipo": "int",
+        "descripcion": "Parámetro de configuración: tiempo_maximo_proceso",
+        "modulo": "General",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "notificaciones_habilitadas",
+        "valor": true,
+        "tipo": "bool",
+        "descripcion": "Parámetro de configuración: notificaciones_habilitadas",
+        "modulo": "Notificaciones",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "workflow_activo",
+        "valor": true,
+        "tipo": "bool",
+        "descripcion": "Parámetro de configuración: workflow_activo",
+        "modulo": "Workflow",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "auto_asignacion",
+        "valor": true,
+        "tipo": "bool",
+        "descripcion": "Parámetro de configuración: auto_asignacion",
+        "modulo": "General",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "categorias_disponibles",
+        "valor": [
+          "Solicitud",
+          "Aprobación",
+          "Rechazo",
+          "Consulta"
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: categorias_disponibles",
+        "modulo": "General",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "roles",
+        "valor": [
+          "Administrador",
+          "Usuario",
+          "Aprobador"
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: roles",
+        "modulo": "General",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "permisos_Administrador",
+        "valor": [
+          "lectura",
+          "escritura",
+          "configuracion",
+          "eliminacion"
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: permisos_Administrador",
+        "modulo": "General",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "permisos_Usuario",
+        "valor": [
+          "lectura",
+          "escritura"
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: permisos_Usuario",
+        "modulo": "Usuarios",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "modulos_Administrador",
+        "valor": [
+          "Todos"
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: modulos_Administrador",
+        "modulo": "General",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "modulos_Usuario",
+        "valor": [
+          "Solicitudes",
+          "Consultas"
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: modulos_Usuario",
+        "modulo": "Usuarios",
+        "editable": true,
+        "requerido": true
+      },
+      {
+        "parametro": "workflows",
+        "valor": [
+          {
+            "nombre": "Aprobación de Solicitudes",
+            "pasos": [
+              "Creación",
+              "Revisión",
+              "Aprobación",
+              "Finalización"
+            ],
+            "activo": true
+          }
+        ],
+        "tipo": "list",
+        "descripcion": "Parámetro de configuración: workflows",
+        "modulo": "Workflow",
+        "editable": true,
+        "requerido": true
+      }
+    ],
+    "tabla_parametros": [
+      {
+        "Parámetro": "tiempo_maximo_proceso",
+        "Valor": "24",
+        "Tipo": "int",
+        "Módulo": "General"
+      },
+      {
+        "Parámetro": "notificaciones_habilitadas",
+        "Valor": "True",
+        "Tipo": "bool",
+        "Módulo": "Notificaciones"
+      },
+      {
+        "Parámetro": "workflow_activo",
+        "Valor": "True",
+        "Tipo": "bool",
+        "Módulo": "Workflow"
+      },
+      {
+        "Parámetro": "auto_asignacion",
+        "Valor": "True",
+        "Tipo": "bool",
+        "Módulo": "General"
+      },
+      {
+        "Parámetro": "categorias_disponibles",
+        "Valor": "['Solicitud', 'Aprobación', 'Rechazo', 'Consulta']",
+        "Tipo": "list",
+        "Módulo": "General"
+      },
+      {
+        "Parámetro": "roles",
+        "Valor": "['Administrador', 'Usuario', 'Aprobador']",
+        "Tipo": "list",
+        "Módulo": "General"
+      },
+      {
+        "Parámetro": "permisos_Administrador",
+        "Valor": "['lectura', 'escritura', 'configuracion', 'eliminacion']",
+        "Tipo": "list",
+        "Módulo": "General"
+      },
+      {
+        "Parámetro": "permisos_Usuario",
+        "Valor": "['lectura', 'escritura']",
+        "Tipo": "list",
+        "Módulo": "Usuarios"
+      },
+      {
+        "Parámetro": "modulos_Administrador",
+        "Valor": "['Todos']",
+        "Tipo": "list",
+        "Módulo": "General"
+      },
+      {
+        "Parámetro": "modulos_Usuario",
+        "Valor": "['Solicitudes', 'Consultas']",
+        "Tipo": "list",
+        "Módulo": "Usuarios"
+      },
+      {
+        "Parámetro": "workflows",
+        "Valor": "[{'nombre': 'Aprobación de Solicitudes', 'pasos': ['Creación', 'Revisión', 'Aprobación', 'Finalización'], 'activo': True}]",
+        "Tipo": "list",
+        "Módulo": "Workflow"
+      }
+    ]
+  }
+}

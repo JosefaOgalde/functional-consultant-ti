@@ -1,0 +1,240 @@
+{
+  "titulo": "Documentación Funcional - Creación de Solicitud",
+  "version": "1.0",
+  "fecha_creacion": "2026-02-16T17:26:30.528691",
+  "autor": "Consultor Funcional de TI",
+  "objetivo": "Documentar el proceso de Creación de Solicitud para implementación en sistema",
+  "alcance": "Proceso completo desde inicio hasta fin",
+  "proceso": {
+    "proceso": "Creación de Solicitud",
+    "fecha_analisis": "2026-02-16T17:26:30.528551",
+    "total_pasos": 3,
+    "pasos": [
+      {
+        "descripcion": "Usuario inicia sesión en el sistema",
+        "actor": "Usuario Final",
+        "sistema": "Sistema de Gestión",
+        "modulo": "Autenticación",
+        "accion": "Login",
+        "pantalla": "Pantalla de Login",
+        "accion_detallada": "Ingresar usuario y contraseña, hacer clic en \"Iniciar Sesión\"",
+        "resultado_esperado": "Usuario autenticado, acceso al dashboard principal"
+      },
+      {
+        "descripcion": "Usuario navega al módulo de solicitudes",
+        "actor": "Usuario Final",
+        "sistema": "Sistema de Gestión",
+        "modulo": "Solicitudes",
+        "accion": "Navegar",
+        "pantalla": "Dashboard",
+        "accion_detallada": "Hacer clic en menú \"Solicitudes\"",
+        "resultado_esperado": "Pantalla de solicitudes visible"
+      },
+      {
+        "descripcion": "Usuario crea nueva solicitud",
+        "actor": "Usuario Final",
+        "sistema": "Sistema de Gestión",
+        "modulo": "Solicitudes",
+        "accion": "Crear",
+        "pantalla": "Formulario de Solicitud",
+        "accion_detallada": "Completar campos obligatorios, adjuntar documentos si aplica, hacer clic en \"Enviar\"",
+        "resultado_esperado": "Solicitud creada y enviada para aprobación",
+        "validaciones": [
+          "Campos obligatorios completos",
+          "Formato de documentos válido"
+        ]
+      }
+    ],
+    "stakeholders": [
+      "Usuario Final"
+    ],
+    "sistemas_involucrados": [
+      "Sistema de Gestión"
+    ],
+    "puntos_criticos": [],
+    "requerimientos_funcionales": [
+      {
+        "id": "RF-001",
+        "descripcion": "Usuario inicia sesión en el sistema",
+        "prioridad": "Media",
+        "sistema": "Sistema de Gestión",
+        "actor": "Usuario Final",
+        "modulo": "Autenticación"
+      },
+      {
+        "id": "RF-002",
+        "descripcion": "Usuario navega al módulo de solicitudes",
+        "prioridad": "Media",
+        "sistema": "Sistema de Gestión",
+        "actor": "Usuario Final",
+        "modulo": "Solicitudes"
+      },
+      {
+        "id": "RF-003",
+        "descripcion": "Usuario crea nueva solicitud",
+        "prioridad": "Media",
+        "sistema": "Sistema de Gestión",
+        "actor": "Usuario Final",
+        "modulo": "Solicitudes"
+      }
+    ],
+    "requerimientos_no_funcionales": [
+      {
+        "id": "RNF-001",
+        "tipo": "Performance",
+        "descripcion": "El sistema debe responder en menos de 3 segundos para operaciones estándar"
+      },
+      {
+        "id": "RNF-002",
+        "tipo": "Seguridad",
+        "descripcion": "Acceso controlado por roles y permisos, autenticación requerida"
+      },
+      {
+        "id": "RNF-003",
+        "tipo": "Usabilidad",
+        "descripcion": "Interfaz intuitiva y fácil de usar, compatible con navegadores estándar"
+      },
+      {
+        "id": "RNF-004",
+        "tipo": "Disponibilidad",
+        "descripcion": "Sistema disponible 99% del tiempo, con respaldo y recuperación de datos"
+      }
+    ]
+  },
+  "flujo_proceso": {
+    "inicio": {
+      "descripcion": "Usuario inicia sesión en el sistema",
+      "actor": "Usuario Final",
+      "sistema": "Sistema de Gestión",
+      "modulo": "Autenticación",
+      "accion": "Login",
+      "pantalla": "Pantalla de Login",
+      "accion_detallada": "Ingresar usuario y contraseña, hacer clic en \"Iniciar Sesión\"",
+      "resultado_esperado": "Usuario autenticado, acceso al dashboard principal"
+    },
+    "pasos_intermedios": [
+      {
+        "descripcion": "Usuario navega al módulo de solicitudes",
+        "actor": "Usuario Final",
+        "sistema": "Sistema de Gestión",
+        "modulo": "Solicitudes",
+        "accion": "Navegar",
+        "pantalla": "Dashboard",
+        "accion_detallada": "Hacer clic en menú \"Solicitudes\"",
+        "resultado_esperado": "Pantalla de solicitudes visible"
+      }
+    ],
+    "fin": {
+      "descripcion": "Usuario crea nueva solicitud",
+      "actor": "Usuario Final",
+      "sistema": "Sistema de Gestión",
+      "modulo": "Solicitudes",
+      "accion": "Crear",
+      "pantalla": "Formulario de Solicitud",
+      "accion_detallada": "Completar campos obligatorios, adjuntar documentos si aplica, hacer clic en \"Enviar\"",
+      "resultado_esperado": "Solicitud creada y enviada para aprobación",
+      "validaciones": [
+        "Campos obligatorios completos",
+        "Formato de documentos válido"
+      ]
+    },
+    "total_pasos": 3
+  },
+  "casos_uso": [
+    {
+      "id": "CU-001",
+      "nombre": "Usuario inicia sesión en el sistema",
+      "actor": "Usuario Final",
+      "precondiciones": [],
+      "flujo_principal": [
+        "Usuario inicia sesión en el sistema"
+      ],
+      "flujos_alternativos": [],
+      "postcondiciones": [],
+      "sistema": "Sistema de Gestión"
+    },
+    {
+      "id": "CU-002",
+      "nombre": "Usuario navega al módulo de solicitudes",
+      "actor": "Usuario Final",
+      "precondiciones": [],
+      "flujo_principal": [
+        "Usuario navega al módulo de solicitudes"
+      ],
+      "flujos_alternativos": [],
+      "postcondiciones": [],
+      "sistema": "Sistema de Gestión"
+    },
+    {
+      "id": "CU-003",
+      "nombre": "Usuario crea nueva solicitud",
+      "actor": "Usuario Final",
+      "precondiciones": [],
+      "flujo_principal": [
+        "Usuario crea nueva solicitud"
+      ],
+      "flujos_alternativos": [],
+      "postcondiciones": [],
+      "sistema": "Sistema de Gestión"
+    }
+  ],
+  "manual_usuario": {
+    "introduccion": "Manual de usuario para el proceso: Creación de Solicitud",
+    "objetivo": "Guía para usuarios finales del sistema",
+    "instrucciones": [
+      {
+        "paso": 1,
+        "descripcion": "Usuario inicia sesión en el sistema",
+        "accion": "Login",
+        "pantalla": "Pantalla de Login",
+        "actor": "Usuario Final"
+      },
+      {
+        "paso": 2,
+        "descripcion": "Usuario navega al módulo de solicitudes",
+        "accion": "Navegar",
+        "pantalla": "Dashboard",
+        "actor": "Usuario Final"
+      },
+      {
+        "paso": 3,
+        "descripcion": "Usuario crea nueva solicitud",
+        "accion": "Crear",
+        "pantalla": "Formulario de Solicitud",
+        "actor": "Usuario Final"
+      }
+    ]
+  },
+  "instructivo": {
+    "titulo": "Instructivo - Creación de Solicitud",
+    "proposito": "Guía paso a paso para ejecutar el proceso",
+    "tiempo_estimado": "15 minutos",
+    "requisitos_previos": [
+      "Acceso al sistema",
+      "Permisos necesarios"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "descripcion": "Usuario inicia sesión en el sistema",
+        "accion_detallada": "Ingresar usuario y contraseña, hacer clic en \"Iniciar Sesión\"",
+        "resultado_esperado": "Usuario autenticado, acceso al dashboard principal",
+        "notas": []
+      },
+      {
+        "numero": 2,
+        "descripcion": "Usuario navega al módulo de solicitudes",
+        "accion_detallada": "Hacer clic en menú \"Solicitudes\"",
+        "resultado_esperado": "Pantalla de solicitudes visible",
+        "notas": []
+      },
+      {
+        "numero": 3,
+        "descripcion": "Usuario crea nueva solicitud",
+        "accion_detallada": "Completar campos obligatorios, adjuntar documentos si aplica, hacer clic en \"Enviar\"",
+        "resultado_esperado": "Solicitud creada y enviada para aprobación",
+        "notas": []
+      }
+    ]
+  }
+}

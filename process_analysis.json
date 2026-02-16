@@ -1,0 +1,121 @@
+{
+  "proceso": "Aprobación de Solicitudes",
+  "fecha_analisis": "2026-02-16T17:26:19.251880",
+  "total_pasos": 5,
+  "pasos": [
+    {
+      "descripcion": "Usuario crea solicitud en sistema",
+      "actor": "Usuario Final",
+      "sistema": "Sistema de Gestión",
+      "modulo": "Solicitudes",
+      "prioridad": "Alta",
+      "critico": true
+    },
+    {
+      "descripcion": "Sistema valida datos de la solicitud",
+      "actor": "Sistema",
+      "sistema": "Sistema de Gestión",
+      "modulo": "Validaciones",
+      "prioridad": "Alta"
+    },
+    {
+      "descripcion": "Solicitud enviada a aprobador",
+      "actor": "Sistema",
+      "sistema": "Sistema de Gestión",
+      "modulo": "Workflow",
+      "prioridad": "Media"
+    },
+    {
+      "descripcion": "Aprobador revisa y aprueba/rechaza",
+      "actor": "Aprobador",
+      "sistema": "Sistema de Gestión",
+      "modulo": "Aprobaciones",
+      "prioridad": "Alta",
+      "critico": true
+    },
+    {
+      "descripcion": "Notificación enviada al usuario",
+      "actor": "Sistema",
+      "sistema": "Sistema de Notificaciones",
+      "modulo": "Comunicaciones",
+      "prioridad": "Baja"
+    }
+  ],
+  "stakeholders": [
+    "Aprobador",
+    "Sistema",
+    "Usuario Final"
+  ],
+  "sistemas_involucrados": [
+    "Sistema de Gestión",
+    "Sistema de Notificaciones"
+  ],
+  "puntos_criticos": [
+    "Usuario crea solicitud en sistema",
+    "Aprobador revisa y aprueba/rechaza"
+  ],
+  "requerimientos_funcionales": [
+    {
+      "id": "RF-001",
+      "descripcion": "Usuario crea solicitud en sistema",
+      "prioridad": "Alta",
+      "sistema": "Sistema de Gestión",
+      "actor": "Usuario Final",
+      "modulo": "Solicitudes"
+    },
+    {
+      "id": "RF-002",
+      "descripcion": "Sistema valida datos de la solicitud",
+      "prioridad": "Alta",
+      "sistema": "Sistema de Gestión",
+      "actor": "Sistema",
+      "modulo": "Validaciones"
+    },
+    {
+      "id": "RF-003",
+      "descripcion": "Solicitud enviada a aprobador",
+      "prioridad": "Media",
+      "sistema": "Sistema de Gestión",
+      "actor": "Sistema",
+      "modulo": "Workflow"
+    },
+    {
+      "id": "RF-004",
+      "descripcion": "Aprobador revisa y aprueba/rechaza",
+      "prioridad": "Alta",
+      "sistema": "Sistema de Gestión",
+      "actor": "Aprobador",
+      "modulo": "Aprobaciones"
+    },
+    {
+      "id": "RF-005",
+      "descripcion": "Notificación enviada al usuario",
+      "prioridad": "Baja",
+      "sistema": "Sistema de Notificaciones",
+      "actor": "Sistema",
+      "modulo": "Comunicaciones"
+    }
+  ],
+  "requerimientos_no_funcionales": [
+    {
+      "id": "RNF-001",
+      "tipo": "Performance",
+      "descripcion": "El sistema debe responder en menos de 3 segundos para operaciones estándar"
+    },
+    {
+      "id": "RNF-002",
+      "tipo": "Seguridad",
+      "descripcion": "Acceso controlado por roles y permisos, autenticación requerida"
+    },
+    {
+      "id": "RNF-003",
+      "tipo": "Usabilidad",
+      "descripcion": "Interfaz intuitiva y fácil de usar, compatible con navegadores estándar"
+    },
+    {
+      "id": "RNF-004",
+      "tipo": "Disponibilidad",
+      "descripcion": "Sistema disponible 99% del tiempo, con respaldo y recuperación de datos"
+    }
+  ]
+}
